@@ -209,11 +209,51 @@ footer {
 .countdown-lock p {
   line-height: 1.8;
   }
+#birthdayLock {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: linear-gradient(135deg, #ffe3ec, #fff5ed);
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+.lock-icon {
+  font-size: 75px;
+  margin-bottom: 20px;
+}
+
+#birthdayLock h1 {
+  color: #d63384;
+  max-width: 450px;
+}
+
+#countdown {
+  font-size: 22px;
+  font-weight: bold;
+  color: #d63384;
+  margin: 20px 0;
+}
+
+body.locked {
+  overflow: hidden;
+}
 </style>
 </head>
 
 <body>
-
+<div id="birthdayLock">
+  <div class="lock-icon">🔒</div>
+  <h1>Something special is waiting for you, Munza! 💗</h1>
+  <p>My surprise for you unlocks on 1 December.</p>
+  <div id="countdown"></div>
+  <p>Until then, keep smiling, my love. 🌷</p>
+</div>
 <section class="hero">
   <div class="heart">❤️</div>
   <div class="small">A LITTLE WORLD MADE FOR YOU</div>
@@ -381,6 +421,33 @@ function makeHeart() {
 }
 
 setInterval(makeHeart, 700);
+const unlockDate = new Date("2026-12-01T00:00:00+05:30").getTime();
+
+function updateBirthdayLock() {
+  const now = new Date().getTime();
+  const distance = unlockDate - now;
+  const lock = document.getElementById("birthdayLock");
+
+  if (distance <= 0) {
+    lock.style.display = "none";
+    document.body.classList.remove("locked");
+    return;
+  }
+
+  lock.style.display = "flex";
+  document.body.classList.add("locked");
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+    `${days} days ${hours} hours ${minutes} minutes ${seconds} seconds`;
+}
+
+updateBirthdayLock();
+setInterval(updateBirthdayLock, 1000);
 </script>
 
 </body>
