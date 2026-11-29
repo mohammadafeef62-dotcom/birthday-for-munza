@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Munza ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff3f5;
+  color: #713e50;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  padding: 75px 22px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #ffe0e8, #fff5f1, #f9dce8);
+}
+
+.small {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #b36b83;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: clamp(48px, 12vw, 76px);
+  color: #bd597a;
+  margin-bottom: 15px;
+}
+
+h2 {
+  font-size: 32px;
+  color: #bd597a;
+  margin-bottom: 22px;
+}
+
+p {
+  line-height: 1.9;
+  font-size: 17px;
+  max-width: 550px;
+  margin: 15px auto;
+}
+
+button {
+  border: none;
+  background: #c85f82;
+  color: white;
+  padding: 16px 30px;
+  border-radius: 35px;
+  font-size: 16px;
+  margin-top: 25px;
+  cursor: pointer;
+  box-shadow: 0 5px 18px #d88da966;
+  transition: .3s;
+}
+
+button:active {
+  transform: scale(.95);
+}
+
+.heart {
+  font-size: 48px;
+  animation: beat 1.2s infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.2); }
+}
+
+.memories {
+  background: #fff9f7;
+}
+
+.memory-card {
+  background: white;
+  max-width: 420px;
+  margin: 30px auto;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 5px 25px #d99aaa30;
+}
+
+.photo-placeholder {
+  height: 230px;
+  background: #fce4eb;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.message {
+  background: linear-gradient(140deg, #f9dce7, #fff0ec);
+}
+
+.surprise {
+  background: #fff9f7;
+}
+
+.hidden {
+  display: none;
+}
+
+#secret {
+  background: white;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 450px;
+  margin: 25px auto;
+  box-shadow: 0 5px 25px #d99aaa30;
+}
+
+footer {
+  padding: 35px 15px;
+  background: #f8dce6;
+  font-size: 15px;
+}
+
+.floating {
+  position: fixed;
+  bottom: -30px;
+  animation: floatUp 7s linear forwards;
+  pointer-events: none;
+  z-index: 5;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+  <div class="heart">❤️</div>
+  <div class="small">A LITTLE WORLD MADE FOR YOU</div>
+
+  <h1>Happy Birthday</h1>
+  <h1>Munza!</h1>
+
+  <p>
+    To my favourite person in the entire universe.
+    Today, this little corner of the internet belongs
+    entirely to you.
+  </p>
+
+  <button onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+    Open your surprise 💌
+  </button>
+</section>
+
+<section class="message" id="letter">
+  <div class="small">A LETTER FROM MY HEART</div>
+  <h2>Dear Munza, 🌷</h2>
+
+  <p>
+    Happy birthday, my love.
+  </p>
+
+  <p>
+    I wish I could be beside you today, hold your hand,
+    look into your eyes and tell you just how much
+    you mean to me.
+  </p>
+
+  <p>
+    Even though distance separates us, you have a
+    special place in every part of my life.
+    You make ordinary days beautiful just by being in them.
+  </p>
+
+  <p>
+    I hope this new chapter brings you endless happiness,
+    beautiful opportunities, peaceful days and everything
+    your heart has ever wished for.
+  </p>
+
+  <p>
+    If I could choose again, I would still choose you.
+    Every single time.
+  </p>
+
+  <h2>Forever yours. ❤️</h2>
+</section>
+
+<section class="memories">
+  <div class="small">OUR LITTLE UNIVERSE</div>
+  <h2>Memories with you 📸</h2>
+
+  <div class="memory-card">
+    <div class="photo-placeholder">🌸</div>
+    <h2>The day we finally met</h2>
+    <p>
+      A day I'll always keep close to my heart.
+      The nervousness, the smiles and the peace
+      of finally sitting beside you.
+    </p>
+  </div>
+
+  <div class="memory-card">
+    <div class="photo-placeholder">💗</div>
+    <h2>Our little moments</h2>
+    <p>
+      All the conversations, laughter, silly moments
+      and memories that make our story ours.
+    </p>
+  </div>
+
+  <div class="memory-card">
+    <div class="photo-placeholder">✨</div>
+    <h2>More memories to come</h2>
+    <p>
+      This is only the beginning.
+      We still have so many beautiful moments
+      waiting for us.
+    </p>
+  </div>
+</section>
+
+<section class="surprise">
+  <div class="small">ONE LAST SURPRISE</div>
+  <h2>Can I tell you a secret? 🥺</h2>
+
+  <p>
+    There's something I've wanted to tell you...
+  </p>
+
+  <button onclick="document.getElementById('secret').classList.toggle('hidden')">
+    Click to discover ❤️
+  </button>
+
+  <div id="secret" class="hidden">
+    <h2>It's YOU. ❤️</h2>
+    <p>
+      You're my favourite notification,
+      my favourite person,
+      my favourite smile,
+      and one of my favourite reasons to be happy.
+    </p>
+    <p>
+      I can't wait for all the birthdays,
+      adventures and memories we'll share.
+    </p>
+    <h2>I love you, Munza! 💗</h2>
+  </div>
+</section>
+
+<footer>
+  Made with all my love, just for you. ❤️
+  <p>Forever & always — Afeef</p>
+</footer>
+
+<script>
+function makeHeart() {
+  const heart = document.createElement("div");
+  heart.className = "floating";
+  heart.innerHTML = ["❤️","💕","💗","🌸","✨"][
+    Math.floor(Math.random() * 5)
+  ];
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 20) + "px";
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 7000);
+}
+
+setInterval(makeHeart, 700);
+</script>
+
+</body>
+</html>
