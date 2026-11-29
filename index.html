@@ -6,6 +6,32 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Munza ❤️</title>
 
+/* Birthday cake animation */
+.cake {
+  font-size: 85px;
+  margin: 25px auto;
+  animation: cakeBounce 2s infinite ease-in-out;
+}
+
+@keyframes cakeBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+.cake-section {
+  background: linear-gradient(140deg, #ffe3ec, #fff5ed);
+}
+
+.cake-message {
+  display: none;
+  margin: 25px auto;
+  padding: 25px;
+  max-width: 430px;
+  background: white;
+  border-radius: 20px;
+  line-height: 1.9;
+}
+  
 <style>
 * {
   margin: 0;
@@ -274,6 +300,35 @@ style="width:100%;height:230px;object-fit:cover;border-radius:15px;">
   </div>
 </section>
 
+<section class="cake-section">
+  <div class="small">MAKE A WISH, MY LOVE</div>
+
+  <h2>A little birthday magic 🎂</h2>
+
+  <div class="cake">🎂</div>
+
+  <p>
+    Close your eyes, make a wish
+    and remember that someone miles away
+    is wishing for your happiness every day.
+  </p>
+
+  <button onclick="document.getElementById('cakeMessage').style.display='block'">
+    Blow your candles, Munza! 💗
+  </button>
+
+  <div class="cake-message" id="cakeMessage">
+    <h2>Happy Birthday, My Love! ❤️</h2>
+    <p>
+      May every wish you make today come true.
+      May you always have reasons to smile.
+      And may I get to celebrate countless
+      more birthdays with you.
+    </p>
+    <h2>Love you endlessly! 🌷</h2>
+  </div>
+</section>
+  
 <footer>
   Made with all my love, just for you. ❤️
   <p>Forever & always — Afeef</p>
